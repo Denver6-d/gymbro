@@ -34,7 +34,9 @@ Everything is stored **on the device**. The app needs no account and no network 
 
 ## Screenshots
 
-Screenshots will live in [`docs/screenshots/`](docs/screenshots/). See the note in that folder for the list of screens to capture.
+<img src="docs/screenshots/gymbro-1.png" alt="Gymbro screenshot 1" width="100%">
+
+<img src="docs/screenshots/gymbro-2.png" alt="Gymbro screenshot 2" width="100%">
 
 ## Tech stack
 
