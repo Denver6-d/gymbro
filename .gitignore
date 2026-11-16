@@ -1,0 +1,72 @@
+# ---- Dependencies ----
+node_modules/
+
+# ---- Expo / build output ----
+.expo/
+.expo-shared/
+dist/
+build/
+web-build/
+out/
+expo-env.d.ts
+.metro-health-check*
+*.tsbuildinfo
+/mobile/ios/
+/mobile/android/
+*.apk
+*.aab
+*.ipa
+
+# ---- Logs ----
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# ---- Env & secrets ----
+.env
+.env.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+credentials.json
+credentials/
+google-services.json
+GoogleService-Info.plist
+.eas/
+eas-secrets*
+*.secret*
+
+# ---- OS files ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.suo
+*.sln.docstore
+.vs/
+
+# ---- Backups / copies of the app ----
+gymbro-backup-*/
+*backup*/
+mobile-copy*/
+mobile - Copy*/
+mobile_old*/
+mobile.bak*/
+
+# ---- Claude Code local-only files (keep shared agents/settings.json) ----
+.claude/settings.local.json
+.claude/memory/
+.claude/todos/
+.claude/projects/
+**/.claude/settings.local.json
+CLAUDE.local.md
