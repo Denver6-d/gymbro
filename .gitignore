@@ -63,10 +63,8 @@ mobile - Copy*/
 mobile_old*/
 mobile.bak*/
 
-# ---- Claude Code local-only files (keep shared agents/settings.json) ----
-.claude/settings.local.json
-.claude/memory/
-.claude/todos/
-.claude/projects/
-**/.claude/settings.local.json
+# ---- AI coding-assistant files (kept locally, never tracked, at any depth) ----
+.claude/
+CLAUDE.md
 CLAUDE.local.md
+AGENTS.md

@@ -83,7 +83,7 @@ mobile/
 
 - **196 unit tests, all passing.** They run on Node's built-in test runner with native TypeScript stripping, so no test framework is installed.
 - **Strict type-checking**: `npx tsc --noEmit` passes with no errors.
-- **Code-review workflow**: changes are made in small steps, each reviewed by a dedicated read-only review agent (`.claude/agents/code-reviewer.md`) that checks calculations, input handling, persistence, and navigation.
+- **Code-review workflow**: changes are made in small steps, and each one goes through a dedicated read-only review step before merging that checks calculations, input handling, persistence, and navigation.
 - **Migrations that preserve user data**: for example, exercises removed from the library are hidden only if they were never used, so past workouts and programs keep working. Profile data was moved into its own table without loss.
 - **Accessibility**: all motion honours Reduce Motion, and this is enforced by tests.
 - **RTL-correct spotlight tour**: tour targets are measured in physical window coordinates and the overlay is pinned to LTR. The spotlight lands on the correct (mirrored) tab in Arabic, and this is covered by a dedicated test.
@@ -133,3 +133,7 @@ npx eas-cli@latest build --platform android --profile preview
 **Gymbro** تطبيق أندرويد لتتبع تمارين المقاومة، يعمل بالكامل على الجهاز دون حساب أو إنترنت. يتيح لك إنشاء برامج تدريبية وتسجيل كل مجموعة (الوزن × التكرارات). يحتوي على مكتبة من 259 تمريناً، ويحسب السعرات والماكروز، ويعرض رسوماً بيانية للتطور، ويكتشف الأرقام القياسية تلقائياً. فيه أيضاً مؤقت راحة وجولة تعريفية للمستخدم الجديد. التطبيق يدعم العربية والإنجليزية مع اتجاه RTL كامل.
 
 بُني بـ React Native وExpo SDK 58 وTypeScript وSQLite. فيه 196 اختباراً ناجحاً، وترحيلات قاعدة البيانات فيه تحافظ على بيانات المستخدم.
+
+## License
+
+MIT — see LICENSE.
