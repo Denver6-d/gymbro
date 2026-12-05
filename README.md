@@ -2,6 +2,8 @@
 
 **A local-first strength-training tracker for Android: plan programs, log every set, and see your progress. Fully bilingual in English and Arabic.**
 
+**[Download the Android app (APK)](https://github.com/Denver6-d/gymbro/releases/latest)** · Android 7.0 or newer
+
 ![React Native](https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=white)
 ![Expo SDK 58](https://img.shields.io/badge/Expo_SDK-58-000020?logo=expo&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
